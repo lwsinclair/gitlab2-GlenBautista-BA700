@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count_sql",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "01e92a9f28c8a40ed1cb90fb6d0bb1a23fd6b780",
+  "source_commit": "7e279763431c0cef2137bbeea4528a0963c956bd",
+  "tier": "mock_data",
+  "notes": "Original is a SQL COUNT query (select count(gender) from customers) against an external customers table. Wrapped unchanged in PROC SQL; a 12-row sample customers table with a gender column is created in autoexec to stand in for the external source. Output: count = 12."
+}
